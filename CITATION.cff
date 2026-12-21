@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20032: Global Burden of Women's Cancers, Stage-Shift MIR Dynamics, Kitagawa Supermodularity, and Cascade Optimality"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20032-womens-cancer-global-health-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - lean4
+  - formal-verification
+  - global-health
+  - womens-cancers
+  - oncology
+  - public-health
+  - hlth-20032
