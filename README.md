@@ -1,6 +1,6 @@
 # HLTH-20032: Formal Global-Health Theory for the Global Burden of Women's Cancers (Lean 4)
 
-[![Verify Lean 4](https://github.com/sntntHb/hlth-20032-womens-cancer-global-health-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20032-womens-cancer-global-health-lean4/actions/workflows/verify-lean4.yml)
+[![Verify Lean 4](https://github.com/sntntHb/hlth-20032-womens-cancer-global-health-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20032-womens-cancer-global-health-lean4/actions/workflows/verify-lean4.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25473225.svg)](https://doi.org/10.5281/zenodo.25473225)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) formalization addressing **HLTH-20032** (Ophira Ginsburg, Freddie Bray, Michel P. Coleman, et al., *"The global burden of women's cancers: a grand challenge in global health"*, *The Lancet*, 2017; published online 2016, `doi:10.1016/S0140-6736(16)31392-7`).
 
@@ -16,3 +16,7 @@ Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero externa
 lean -o WomensCancerGlobalHealthResolution.olean WomensCancerGlobalHealthResolution.lean
 python3 verify_all.py
 ```
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25473225`](https://doi.org/10.5281/zenodo.25473225)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25473224`](https://doi.org/10.5281/zenodo.25473224)
