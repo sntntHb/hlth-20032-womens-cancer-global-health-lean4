@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20032: Global Burden of Women's Cancers, Stage-Shift MIR Dynamics, Kitagawa Supermodularity, and Cascade Optimality"
+title: "Lean 4 Mathematical Model Formalization for HLTH-20032: HLTH-20032: Formal Global-Health Theory for the Global Burden of Women's Cancers (Lean 4)"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20032-womens-cancer-global-health-lean4"
 license: MIT
 version: "1.0.0"

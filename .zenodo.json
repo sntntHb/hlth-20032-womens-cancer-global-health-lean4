@@ -1,0 +1,27 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20032: HLTH-20032: Formal Global-Health Theory for the Global Burden of Women's Cancers (Lean 4)",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20032</strong> (Ophira Ginsburg, Freddie Bray, Michel P. Coleman, et al., <em>The global burden of women's cancers: a grand challenge in global health</em>, <em>The Lancet</em>, 2017; published online 2016, DOI: 10.1016/S0140-6736(16)31392-7). It formalizes idealized mathematical structures related to <strong>HLTH-20032: Formal Global-Health Theory for the Global Burden of Women's Cancers (Lean 4)</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 6 main theorems are proved: (1) <code>mir_stage_shift_identity</code> (mir stage shift identity) establishes <code>mortalityRate I a1 sE sL / I = 1 − sL − a1 · (sE − sL) ∧ (mortalityRate I a1 sE sL / I) − (mortalityRate I a2 sE sL / I) = (a2 − a1) · (sE − sL) ∧ mortalityRate I a1 sE sL − mortalityRate I a2 sE sL = I · (a2 − a1) · (sE − sL) ∧ mortalityRate I a2 sE sL &lt; mortalityRate I a1 sE sL</code>; (2) <code>kitagawa_global_survival_gap_decomposition</code> (kitagawa global survival gap decomposition) establishes <code>overallSurvival aH sEH sLH − overallSurvival aL sEL sLL = (aH − aL) · (sEL − sLL) + aL · (sEH − sEL) + (1 − aL) · (sLH − sLL) + (aH − aL) · ((sEH − sEL) − (sLH − sLL))</code>; (3) <code>early_detection_treatment_supermodularity</code> (early detection treatment supermodularity) establishes <code>(overallSurvival aH sEH sLH − overallSurvival aL sEL sLL) − ((overallSurvival aH sEL sLL − overallSurvival aL sEL sLL) + (overallSurvival aL sEH sLH − overallSurvival aL sEL sLL)) = (aH − aL) · ((sEH − sEL) − (sLH − sLL)) ∧ (overallSurvival aH sEL sLL − overallSurvival aL sEL sLL) + (overallSurvival aL sEH sLH − overallSurvival aL sEL sLL) &lt; overallSurvival aH sEH sLH − overallSurvival aL sEL sLL</code>; (4) <code>prevention_screening_cascade_dominance</code> (prevention screening cascade dominance) establishes <code>I · (1 − S0) − (1 − v) · I · (1 − S1) = v · I · (1 − S0) + (1 − v) · I · (S1 − S0) ∧ (1 − v) · I · (1 − S1) &lt; (1 − v) · I · (1 − S0) ∧ (1 − v) · I · (1 − S1) &lt; I · (1 − S1)</code>; (5) <code>budget_marginal_lives_saved_optimality</code> (budget marginal lives saved optimality) establishes <code>((B1 + dB) · r1 + (B2 − dB) · r2) − (B1 · r1 + B2 · r2) = dB · (r1 − r2) ∧ B1 · r1 + B2 · r2 &lt; (B1 + dB) · r1 + (B2 − dB) · r2</code>; (6) <code>global_mir_convex_hull_bound</code> (global mir convex hull bound) establishes <code>L ≤ finSum (fun i =&gt; I i · mir i) / finSum I ∧ finSum (fun i =&gt; I i · mir i) / finSum I ≤ U</code>. A concrete exact-rational witness <code>womens_cancer_lmic_hic_witness</code> over <code>RatQ</code> verifies <code>aL = 3/10, aH = 7/10, sEL = 7/10, sLL = 1/5, sEH = 9/10, sLH = 3/10</code> satisfying <code>overallSurvival aL sEL sLL = 7/20 ∧ overallSurvival aH sEH sLH = 18/25 ∧ (aH − aL)·((sEH − sEL) − (sLH − sLL)) = 1/25 ∧ 0 &lt; (aH − aL)·((sEH − sEL) − (sLH − sLL))</code>.</p><p>All proofs are machine-checked in <code>WomensCancerGlobalHealthResolution.lean</code> (1,309 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20032-womens-cancer-global-health-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "womens",
+    "cancer",
+    "global"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/S0140-6736(16",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}
